@@ -2397,5 +2397,21 @@
       "framework"
     ],
     "score": 93.85
+  },
+  {
+    "full_name": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "posted_at": "2026-11-28T22:15:42.975790+00:00",
+    "name": "archify",
+    "language": "JavaScript",
+    "stars": 101210,
+    "topics": [
+      "architecture-diagram",
+      "developer-tools",
+      "system-design",
+      "agent-skills",
+      "codex"
+    ],
+    "score": 95.99
   }
 ]
