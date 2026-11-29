@@ -2413,5 +2413,21 @@
       "codex"
     ],
     "score": 95.99
+  },
+  {
+    "full_name": "keras-team/keras",
+    "url": "https://github.com/keras-team/keras",
+    "posted_at": "2026-11-29T22:16:29.223839+00:00",
+    "name": "keras",
+    "language": "Python",
+    "stars": 64458,
+    "topics": [
+      "deep-learning",
+      "tensorflow",
+      "neural-networks",
+      "machine-learning",
+      "data-science"
+    ],
+    "score": 92.22
   }
 ]
