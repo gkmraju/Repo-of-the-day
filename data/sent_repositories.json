@@ -2429,5 +2429,21 @@
       "data-science"
     ],
     "score": 92.22
+  },
+  {
+    "full_name": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "posted_at": "2026-12-01T06:01:05.839474+00:00",
+    "name": "rea",
+    "language": "TypeScript",
+    "stars": 485099,
+    "topics": [
+      "cli",
+      "mcp",
+      "agent-skills",
+      "dsh-plugin",
+      "claude-code"
+    ],
+    "score": 94.41
   }
 ]
