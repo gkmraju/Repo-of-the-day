@@ -2445,5 +2445,21 @@
       "claude-code"
     ],
     "score": 94.41
+  },
+  {
+    "full_name": "public-apis/public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "posted_at": "2026-12-02T13:14:24.712898+00:00",
+    "name": "public-apis",
+    "language": "Python",
+    "stars": 502568,
+    "topics": [
+      "api",
+      "public-apis",
+      "free",
+      "apis",
+      "list"
+    ],
+    "score": 95.33
   }
 ]
