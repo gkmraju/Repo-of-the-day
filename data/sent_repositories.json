@@ -2477,5 +2477,21 @@
       "html-to-markdown"
     ],
     "score": 94.29
+  },
+  {
+    "full_name": "CopilotKit/CopilotKit",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "posted_at": "2026-12-04T22:43:53.742712+00:00",
+    "name": "CopilotKit",
+    "language": "TypeScript",
+    "stars": 39136,
+    "topics": [
+      "ai",
+      "llm",
+      "nextjs",
+      "open-source",
+      "react"
+    ],
+    "score": 96.93
   }
 ]
