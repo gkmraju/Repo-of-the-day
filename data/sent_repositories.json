@@ -2493,5 +2493,21 @@
       "react"
     ],
     "score": 96.93
+  },
+  {
+    "full_name": "langfuse/langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "posted_at": "2026-12-05T22:29:21.202749+00:00",
+    "name": "langfuse",
+    "language": "TypeScript",
+    "stars": 38243,
+    "topics": [
+      "analytics",
+      "llm",
+      "llmops",
+      "large-language-models",
+      "openai"
+    ],
+    "score": 98.88
   }
 ]
