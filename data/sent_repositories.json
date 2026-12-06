@@ -2509,5 +2509,21 @@
       "openai"
     ],
     "score": 98.88
+  },
+  {
+    "full_name": "Infisical/infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "posted_at": "2026-12-06T22:29:57.524660+00:00",
+    "name": "infisical",
+    "language": "TypeScript",
+    "stars": 32536,
+    "topics": [
+      "environment-variables",
+      "secret-management",
+      "secrets",
+      "security",
+      "open-source"
+    ],
+    "score": 96.01
   }
 ]
