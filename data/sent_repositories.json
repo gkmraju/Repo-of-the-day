@@ -2525,5 +2525,21 @@
       "open-source"
     ],
     "score": 96.01
+  },
+  {
+    "full_name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "posted_at": "2026-12-08T04:35:46.838327+00:00",
+    "name": "omlx",
+    "language": "Python",
+    "stars": 25046,
+    "topics": [
+      "apple-silicon",
+      "inference-server",
+      "llm",
+      "macos",
+      "mlx"
+    ],
+    "score": 96.9
   }
 ]
