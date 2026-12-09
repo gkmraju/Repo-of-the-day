@@ -2541,5 +2541,21 @@
       "mlx"
     ],
     "score": 96.9
+  },
+  {
+    "full_name": "chartjs/Chart.js",
+    "url": "https://github.com/chartjs/Chart.js",
+    "posted_at": "2026-12-09T01:25:46.574413+00:00",
+    "name": "Chart.js",
+    "language": "JavaScript",
+    "stars": 67870,
+    "topics": [
+      "javascript",
+      "chart",
+      "html5",
+      "canvas",
+      "graph"
+    ],
+    "score": 93.04
   }
 ]
