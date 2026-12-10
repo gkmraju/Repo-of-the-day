@@ -2557,5 +2557,20 @@
       "graph"
     ],
     "score": 93.04
+  },
+  {
+    "full_name": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "posted_at": "2026-12-10T05:54:48.692693+00:00",
+    "name": "hindsight",
+    "language": "Python",
+    "stars": 68662,
+    "topics": [
+      "agentic-ai",
+      "memory",
+      "agents",
+      "ai-memory"
+    ],
+    "score": 97.91
   }
 ]
