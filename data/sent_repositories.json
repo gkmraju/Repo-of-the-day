@@ -2572,5 +2572,21 @@
       "ai-memory"
     ],
     "score": 97.91
+  },
+  {
+    "full_name": "pingdotgg/t3code",
+    "url": "https://github.com/pingdotgg/t3code",
+    "posted_at": "2026-12-11T07:47:02.471262+00:00",
+    "name": "t3code",
+    "language": "TypeScript",
+    "stars": 96259,
+    "topics": [
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "chatgpt",
+      "claude"
+    ],
+    "score": 94.16
   }
 ]
