@@ -2604,5 +2604,21 @@
       "applications"
     ],
     "score": 98.5
+  },
+  {
+    "full_name": "mitmproxy/mitmproxy",
+    "url": "https://github.com/mitmproxy/mitmproxy",
+    "posted_at": "2026-12-13T06:05:11.369819+00:00",
+    "name": "mitmproxy",
+    "language": "Python",
+    "stars": 47591,
+    "topics": [
+      "python",
+      "security",
+      "man-in-the-middle",
+      "tls",
+      "ssl"
+    ],
+    "score": 92.99
   }
 ]
