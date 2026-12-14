@@ -2620,5 +2620,21 @@
       "ssl"
     ],
     "score": 92.99
+  },
+  {
+    "full_name": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "posted_at": "2026-12-14T05:51:25.675208+00:00",
+    "name": "LangBot",
+    "language": "Python",
+    "stars": 24537,
+    "topics": [
+      "qq",
+      "openai",
+      "agent",
+      "llm",
+      "wechat"
+    ],
+    "score": 95.86
   }
 ]
