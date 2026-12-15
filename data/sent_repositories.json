@@ -2636,5 +2636,21 @@
       "wechat"
     ],
     "score": 95.86
+  },
+  {
+    "full_name": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "posted_at": "2026-12-15T12:10:34.503793+00:00",
+    "name": "hyperframes",
+    "language": "TypeScript",
+    "stars": 105776,
+    "topics": [
+      "ai",
+      "animation",
+      "ffmpeg",
+      "gsap",
+      "html"
+    ],
+    "score": 94.21
   }
 ]
