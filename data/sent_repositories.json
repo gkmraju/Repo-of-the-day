@@ -2652,5 +2652,21 @@
       "html"
     ],
     "score": 94.21
+  },
+  {
+    "full_name": "MervinPraison/PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "posted_at": "2026-12-16T07:29:58.114193+00:00",
+    "name": "PraisonAI",
+    "language": "Python",
+    "stars": 10506,
+    "topics": [
+      "agents",
+      "ai",
+      "aiagents",
+      "framework",
+      "ai-agent-framework"
+    ],
+    "score": 94.9
   }
 ]
