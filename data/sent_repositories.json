@@ -2668,5 +2668,21 @@
       "ai-agent-framework"
     ],
     "score": 94.9
+  },
+  {
+    "full_name": "ionic-team/ionic-framework",
+    "url": "https://github.com/ionic-team/ionic-framework",
+    "posted_at": "2026-12-16T22:47:09.433030+00:00",
+    "name": "ionic-framework",
+    "language": "TypeScript",
+    "stars": 52817,
+    "topics": [
+      "ionic",
+      "mobile",
+      "framework",
+      "angular",
+      "javascript"
+    ],
+    "score": 95.46
   }
 ]
