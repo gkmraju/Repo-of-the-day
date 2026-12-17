@@ -2684,5 +2684,21 @@
       "javascript"
     ],
     "score": 95.46
+  },
+  {
+    "full_name": "mastra-ai/mastra",
+    "url": "https://github.com/mastra-ai/mastra",
+    "posted_at": "2026-12-17T19:55:09.957854+00:00",
+    "name": "mastra",
+    "language": "TypeScript",
+    "stars": 30253,
+    "topics": [
+      "agents",
+      "ai",
+      "chatbots",
+      "javascript",
+      "llm"
+    ],
+    "score": 94.7
   }
 ]
