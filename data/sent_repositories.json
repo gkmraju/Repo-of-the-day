@@ -2700,5 +2700,21 @@
       "llm"
     ],
     "score": 94.7
+  },
+  {
+    "full_name": "traefik/traefik",
+    "url": "https://github.com/traefik/traefik",
+    "posted_at": "2026-12-18T19:58:43.136915+00:00",
+    "name": "traefik",
+    "language": "Go",
+    "stars": 66016,
+    "topics": [
+      "microservice",
+      "docker",
+      "consul",
+      "kubernetes",
+      "load-balancer"
+    ],
+    "score": 95.14
   }
 ]
