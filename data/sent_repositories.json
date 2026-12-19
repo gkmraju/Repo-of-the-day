@@ -2716,5 +2716,19 @@
       "load-balancer"
     ],
     "score": 95.14
+  },
+  {
+    "full_name": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "posted_at": "2026-12-19T19:16:00.395655+00:00",
+    "name": "openpilot",
+    "language": "Python",
+    "stars": 66127,
+    "topics": [
+      "driver-assistance-systems",
+      "robotics",
+      "advanced-driver-assistance-systems"
+    ],
+    "score": 94.11
   }
 ]
