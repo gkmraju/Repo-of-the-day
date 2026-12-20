@@ -2730,5 +2730,21 @@
       "advanced-driver-assistance-systems"
     ],
     "score": 94.11
+  },
+  {
+    "full_name": "node-red/node-red",
+    "url": "https://github.com/node-red/node-red",
+    "posted_at": "2026-12-20T19:29:40.514573+00:00",
+    "name": "node-red",
+    "language": "JavaScript",
+    "stars": 23999,
+    "topics": [
+      "node-red",
+      "javascript",
+      "low-code",
+      "openjs-foundation",
+      "flow-based-programming"
+    ],
+    "score": 93.41
   }
 ]
