@@ -2746,5 +2746,21 @@
       "flow-based-programming"
     ],
     "score": 93.41
+  },
+  {
+    "full_name": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "posted_at": "2026-12-21T22:45:22.033652+00:00",
+    "name": "Vibe-Trading",
+    "language": "Python",
+    "stars": 41651,
+    "topics": [
+      "backtesting",
+      "multi-agent",
+      "quantitative-finance",
+      "trading",
+      "ai-agent"
+    ],
+    "score": 99.02
   }
 ]
