@@ -2762,5 +2762,21 @@
       "ai-agent"
     ],
     "score": 99.02
+  },
+  {
+    "full_name": "pandas-dev/pandas",
+    "url": "https://github.com/pandas-dev/pandas",
+    "posted_at": "2026-12-22T20:59:48.008932+00:00",
+    "name": "pandas",
+    "language": "Python",
+    "stars": 50941,
+    "topics": [
+      "data-analysis",
+      "pandas",
+      "flexible",
+      "alignment",
+      "python"
+    ],
+    "score": 92.22
   }
 ]
