@@ -2778,5 +2778,21 @@
       "python"
     ],
     "score": 92.22
+  },
+  {
+    "full_name": "NVIDIA/TensorRT-LLM",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM",
+    "posted_at": "2026-12-23T20:53:19.169878+00:00",
+    "name": "TensorRT-LLM",
+    "language": "Python",
+    "stars": 15351,
+    "topics": [
+      "blackwell",
+      "cuda",
+      "moe",
+      "pytorch",
+      "llm-serving"
+    ],
+    "score": 94.77
   }
 ]
