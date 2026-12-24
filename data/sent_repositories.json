@@ -2794,5 +2794,21 @@
       "llm-serving"
     ],
     "score": 94.77
+  },
+  {
+    "full_name": "BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm",
+    "posted_at": "2026-12-24T20:49:25.929197+00:00",
+    "name": "litellm",
+    "language": "Python",
+    "stars": 65759,
+    "topics": [
+      "anthropic",
+      "langchain",
+      "llm",
+      "llmops",
+      "openai"
+    ],
+    "score": 98.0
   }
 ]
