@@ -2810,5 +2810,21 @@
       "openai"
     ],
     "score": 98.0
+  },
+  {
+    "full_name": "pydantic/pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "posted_at": "2026-12-25T20:47:52.676841+00:00",
+    "name": "pydantic",
+    "language": "Python",
+    "stars": 30455,
+    "topics": [
+      "validation",
+      "parsing",
+      "json-schema",
+      "pydantic",
+      "python"
+    ],
+    "score": 94.28
   }
 ]
