@@ -2826,5 +2826,21 @@
       "python"
     ],
     "score": 94.28
+  },
+  {
+    "full_name": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "posted_at": "2026-12-26T19:34:44.274013+00:00",
+    "name": "mlflow",
+    "language": "Python",
+    "stars": 30511,
+    "topics": [
+      "machine-learning",
+      "ai",
+      "mlflow",
+      "apache-spark",
+      "model-management"
+    ],
+    "score": 95.86
   }
 ]
