@@ -2842,5 +2842,21 @@
       "model-management"
     ],
     "score": 95.86
+  },
+  {
+    "full_name": "deepspeedai/DeepSpeed",
+    "url": "https://github.com/deepspeedai/DeepSpeed",
+    "posted_at": "2026-12-27T19:58:45.117062+00:00",
+    "name": "DeepSpeed",
+    "language": "Python",
+    "stars": 43520,
+    "topics": [
+      "deep-learning",
+      "pytorch",
+      "gpu",
+      "machine-learning",
+      "billion-parameters"
+    ],
+    "score": 98.68
   }
 ]
