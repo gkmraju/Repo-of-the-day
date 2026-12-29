@@ -2858,5 +2858,21 @@
       "billion-parameters"
     ],
     "score": 98.68
+  },
+  {
+    "full_name": "HeyPuter/puter",
+    "url": "https://github.com/HeyPuter/puter",
+    "posted_at": "2026-12-29T00:19:33.599821+00:00",
+    "name": "puter",
+    "language": "TypeScript",
+    "stars": 44460,
+    "topics": [
+      "desktop",
+      "desktop-environment",
+      "osjs",
+      "web-desktop",
+      "webtop"
+    ],
+    "score": 94.33
   }
 ]
