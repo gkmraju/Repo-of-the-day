@@ -2888,5 +2888,21 @@
       "javascript"
     ],
     "score": 92.07
+  },
+  {
+    "full_name": "markedjs/marked",
+    "url": "https://github.com/markedjs/marked",
+    "posted_at": "2026-12-30T21:34:41.718799+00:00",
+    "name": "marked",
+    "language": "JavaScript",
+    "stars": 37389,
+    "topics": [
+      "markdown",
+      "compiler",
+      "parser",
+      "commonmark",
+      "gfm"
+    ],
+    "score": 95.22
   }
 ]
