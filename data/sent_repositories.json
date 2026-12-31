@@ -2904,5 +2904,21 @@
       "gfm"
     ],
     "score": 95.22
+  },
+  {
+    "full_name": "soxoj/maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "posted_at": "2026-12-31T21:32:14.917776+00:00",
+    "name": "maigret",
+    "language": "Python",
+    "stars": 42855,
+    "topics": [
+      "osint",
+      "social-network",
+      "identification",
+      "socmint",
+      "sherlock"
+    ],
+    "score": 97.7
   }
 ]
