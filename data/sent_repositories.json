@@ -2920,5 +2920,21 @@
       "sherlock"
     ],
     "score": 97.7
+  },
+  {
+    "full_name": "zhayujie/CowAgent",
+    "url": "https://github.com/zhayujie/CowAgent",
+    "posted_at": "2027-01-01T21:49:18.457211+00:00",
+    "name": "CowAgent",
+    "language": "Python",
+    "stars": 48670,
+    "topics": [
+      "openai",
+      "ai",
+      "llm",
+      "ai-agent",
+      "deepseek"
+    ],
+    "score": 98.94
   }
 ]
